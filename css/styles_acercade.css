@@ -85,7 +85,7 @@ main {
     flex-direction: column;
     align-items: center;
     background: #FDD9FF;
-    padding: 20px;
+    padding: 30px;
 }
 
 .seccion {
@@ -97,7 +97,7 @@ main {
     border: 1px solid #FA8FE4;
     border-radius: 20px;
     padding: 25px;
-    margin: 15px auto;
+    margin: 40px auto;
 }
 
 .subtitulo {
@@ -148,7 +148,7 @@ audio {
 .seccion:hover {
     background: #FBC2FF;
     box-shadow: 0 8px 18px rgba(224, 32, 96, 0.12);
-    border: 2px solid #ED2165;
+    outline: 2px solid #ED2165;
 }
 
 .subir {
