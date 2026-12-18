@@ -88,6 +88,18 @@ main {
     padding: 20px;
 }
 
+.seccion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    background: #FBCFFF;
+    border: 1px solid #FA8FE4;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 15px auto;
+}
+
 .subtitulo {
     color: #ED2165;
     text-align: center;
