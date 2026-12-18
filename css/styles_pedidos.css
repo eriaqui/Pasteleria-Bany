@@ -85,22 +85,22 @@ main {
     flex-direction: column;
     align-items: center;
     background: #FDD9FF;
-    padding: 25px;
+    padding: 0;
 }
 
-main section {
+main {
     display: flex;
-    justify-content: center;
-    align-items: stretch;
-    width: 95%;
-    max-width: 1300px;
-    margin: 15px auto;
+    flex-direction: column;
+    background-color: #FDD9FF;
+    align-items: center;
+    padding: 0;
 }
 
 .subtitulo {
     color: #ED2165;
     text-align: center;
-    padding: 10px;
+    padding: 35px;
+    font-size: 17px;
 }
 
 form {
@@ -307,7 +307,7 @@ footer a {
         padding: 10px;
     }
 
-    main section {
+    .seccion {
         width: 100%;
     }
 
@@ -323,7 +323,12 @@ footer a {
         font-size: 16px;
     }
 
-    .boton {
+    .boton_enviar {
+        width: 100%;
+        max-width: 220px;
+    }
+
+    .boton_limpiar {
         width: 100%;
         max-width: 220px;
     }
