@@ -148,11 +148,6 @@ main {
   border-radius: 20px;
 }
 
-.article h3 {
-  color: #EF3E79;
-  margin: 10px 0;
-}
-
 button {
   width: 120px;
   height: 40px;
@@ -288,4 +283,5 @@ header {
   .iframe {
     height: 320px;
   }
+  
 }
