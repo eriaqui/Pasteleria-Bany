@@ -83,10 +83,11 @@ nav {
 }
 
 main {
-  display: flex;
-  flex-direction: column;
-  background-color: #FDD9FF;
-  align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-color: #FDD9FF;
+    align-items: center;
+    padding: 20px;
 }
 
 .caja_banner {
@@ -105,9 +106,10 @@ main {
   display: flex;
   flex-direction: column;
   align-items: center;
-  align-content: center;
-  justify-content: center;
-  padding: 10px;
+  width: 90%;
+  border-radius: 20px;
+  padding: 25px;
+  margin: 15px auto;
 }
 
 .subtitulo {
