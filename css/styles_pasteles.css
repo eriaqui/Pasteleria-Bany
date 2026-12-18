@@ -96,8 +96,6 @@ main {
     align-items: center;
     width: 90%;
     background: #FBCFFF;
-    border: 1px solid #FA8FE4;
-    border-radius: 20px;
     padding: 25px;
     margin: 15px auto;
 }
