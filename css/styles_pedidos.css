@@ -97,6 +97,12 @@ main section {
     margin: 15px auto;
 }
 
+.subtitulo {
+    color: #ED2165;
+    text-align: center;
+    padding: 10px;
+}
+
 form {
     width: 100%;
     max-width: 850px;
