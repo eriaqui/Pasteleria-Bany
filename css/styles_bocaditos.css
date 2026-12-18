@@ -129,12 +129,6 @@ main {
     border-radius: 20px;
 }
 
-.articulo h3 {
-    color: #EF3E79;
-    margin: 10px 0;
-    text-align: center;
-}
-
 .articulo p {
     text-align: justify;
     line-height: 1.6;
