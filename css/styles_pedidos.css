@@ -49,6 +49,7 @@ div a {
 
 nav {
     display: flex;
+    flex-direction: row;
     justify-content: center;
     align-items: center;
     background: #ED2165;
