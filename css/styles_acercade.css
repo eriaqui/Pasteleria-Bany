@@ -88,67 +88,82 @@ main {
     padding: 30px;
 }
 
+.subtitulo {
+    color: #ED2165;
+    text-align: center;
+    padding: 10px;
+}
+
 .seccion {
     display: flex;
     flex-direction: column;
     align-items: center;
     width: 90%;
-    background: #FBCFFF;
-    border: 1px solid #FA8FE4;
-    border-radius: 20px;
-    padding: 25px;
-    margin: 40px auto;
+    padding: 0;
+    margin: 0 auto;
 }
 
-.subtitulo {
-    color: #EF3E79;
-    text-align: center;
-
+.contenedor_articulos {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 20px;
+  margin: 15px auto;
+  width: 90%;
 }
 
 .articulo {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    padding: 15px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  background: #FBCFFF;
+  border: 1px solid #FA8FE4;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 10px;
+  
+}
+
+.articulo:hover {
+  background: #FBC2FF;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(224, 32, 96, 0.12);
+  border: 2px solid #ED2165;
+}
+
+.articuloimagen {
+  width: 45%;
+  border-radius: 20px;
+  margin: 25px;
 }
 
 .articulo p {
-    width: 100%;
     text-align: justify;
-    line-height: 1.8;
+    line-height: 1.6;
     margin: 10px 0;
 }
 
 .articulo ul {
-    width: 100%;
-    padding-left: 25px;
+    padding-left: 22px;
     margin: 10px 0;
-    line-height: 1.8;
+    line-height: 1.6;
 }
 
 .articulo li {
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
-.articulo img {
-    width: 40%;
-    height: auto;
-    border-radius: 20px;
-    margin: 15px auto;
+.articulo a {
+    margin-top: 15px;
 }
 
 audio {
     width: 100%;
     max-width: 450px;
-    margin: 15px auto;
-}
-
-.seccion:hover {
-    background: #FBC2FF;
-    box-shadow: 0 8px 18px rgba(224, 32, 96, 0.12);
-    outline: 2px solid #ED2165;
+    margin-bottom: 50px;
 }
 
 .subir {
@@ -245,35 +260,35 @@ footer a {
         padding: 10px;
     }
 
-    .seccion {
+        .subtitulo {
+        font-size: 20px;
+    }
+
+    .contenedor_articulos {
+        flex-direction: column;
+        align-items: center;
         width: 100%;
+        gap: 15px;
+        margin: 10px 0;
+    }
+
+    .articulo {
+        width: 95%;
+        margin: 5px 0;
         padding: 15px;
-        margin: 10px auto;
     }
 
-    .seccion h2 {
-        font-size: 22px;
-    }
-
-    .seccion h3 {
-        font-size: 19px;
-    }
-
-    .seccion {
-        padding: 5px;
-    }
-
-    .seccion p {
+    .articulo p {
         font-size: 14px;
         line-height: 1.7;
     }
 
-    .seccion ul {
+    .articulo ul {
         font-size: 14px;
         padding-left: 20px;
     }
 
-    .seccion img {
+    .articulo img {
         width: 100%;
         max-width: 350px;
     }
