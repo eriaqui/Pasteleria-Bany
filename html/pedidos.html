@@ -5,8 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pastelería Bany - Pedidos</title>
-  <link rel="icon" href="../Imagen/Logo Pastelería Bany.png">
-  <link rel="stylesheet" href="../css/styles_pedidos.css">
+  <link rel="icon" href="Imagen/Logo Pastelería Bany.png">
+  <link rel="stylesheet" href="css/styles_pedidos.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
@@ -16,11 +16,11 @@
 
 <body>
   <div class="contenedor">
-    <a name="subir"></a>
+    <a id="subir"></a>
     <header>
       <div>
         <a href="index.html">
-          <img class="logo" src="../Imagen/Logo Pastelería Bany.png" alt="Logo">
+          <img class="logo" src="Imagen/Logo Pastelería Bany.png" alt="Logo">
         </a>
       </div>
       <div>
@@ -107,78 +107,3 @@
 
             <p>Seleccione los bocaditos (Opcional)</p>
 
-            <input class="opcion" type="checkbox" id="alfajores">
-            <label class="texto-opcion" for="alfajores">Alfajores</label>
-
-            <input class="opcion" type="checkbox" id="brochetas">
-            <label class="texto-opcion" for="brochetas">Brochetas</label>
-
-            <input class="opcion" type="checkbox" id="frugos">
-            <label class="texto-opcion" for="frugos">Cajitas frugos</label>
-
-            <input class="opcion" type="checkbox" id="cupcakes">
-            <label class="texto-opcion" for="cupcakes">Cupcakes</label>
-
-            <input class="opcion" type="checkbox" id="empanaditas">
-            <label class="texto-opcion" for="empanaditas">Empanaditas</label>
-
-            <input class="opcion" type="checkbox" id="minihamburguesas">
-            <label class="texto-opcion" for="minihamburguesas">Minihamburguesas</label>
-
-            <input class="opcion" type="checkbox" id="minipies">
-            <label class="texto-opcion" for="minipies">Minipies</label>
-
-            <input class="opcion" type="checkbox" id="mousse">
-            <label class="texto-opcion" for="mousse">Mousse de maracuyá</label>
-          </fieldset>
-
-          <fieldset>
-            <legend>Entrega del pedido</legend>
-
-            <label for="fechaentrega">Elija la fecha de entrega:</label>
-            <input class="campo" type="date" id="fechaentrega">
-
-            <p>Opciones de entrega</p>
-
-            <input class="opcion" type="radio" name="entrega" id="enlocal">
-            <label class="texto-opcion" for="enlocal">En local</label>
-
-            <input class="opcion" type="radio" name="entrega" id="delivery">
-            <label class="texto-opcion" for="delivery">Delivery</label>
-
-            <label for="direccion">Dirección</label>
-            <textarea class="campo" name="direccion" id="direccion" placeholder="Dirección"></textarea>
-          </fieldset>
-
-          <div class="botones">
-            <input class="boton_enviar" type="submit" value="Enviar pedido">
-            <input class="boton_limpiar" type="reset" value="Limpiar">
-          </div>
-        </form>
-      </section>
-      <div>
-        <a class="subir" href="#subir">
-          <h3>Volver al principio</h3>
-        </a>
-      </div>
-    </main>
-    <footer>
-      <h3 class="ubicanos">Ubícanos en Urb. San Rafael G4-13 Nvo. Chimbote</h3>
-      <iframe class="iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3939.371079207462!2d-78.52274532580402!3d-9.120915794343148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91ab85b4d131ade7%3A0x2b313599d6097738!2sG4%2C%20Nuevo%20Chimbote%2002711!5e0!3m2!1ses!2spe!4v1792747728932!5m2!1ses!2spe" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-      <a name="contacto"></a>
-      <h2>Contáctanos</h2>
-      <p>
-        Teléfono: 947 287 298 <br>
-        <a class="linkred" href="https://www.facebook.com/profile.php?id=100062835773880" target="blank"><i class="fa-brands fa-facebook"></i>
-          <span>Facebook</span>
-        </a>
-        <a class="linkred" href="https://www.instagram.com/pasteleria_bany/" target="blank"><i class="fa-brands fa-instagram"></i>
-          <span>Instagram</span>
-        </a><br><br>
-        © 2026 - Pastelería Bany - Todos los derechos reservados
-      </p>
-    </footer>
-  </div>
-</body>
-
-</html>
