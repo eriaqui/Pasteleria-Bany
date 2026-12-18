@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #E02060;
+}
+
+.logo {
+    width: 100px;
+}
+
+.titulo {
+    font-size: 60px;
+    font-family: "Great Vibes", cursive;
+    color: #FFFFFF;
+}
+
+div a {
+    text-decoration: none;
+}
+
+.buscar {
+    width: 220px;
+    height: 38px;
+    padding: 10px;
+    border: 2px solid #FFFFFF;
+    border-radius: 20px;
+}
+
+.buscar:focus {
+    background: #FCE6FF;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background: #ED2165;
+}
+
+.items {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.items a {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 8px;
+    color: #FFFFFF;
+    text-decoration: none;
+    text-align: center;
+}
+
+.items a:hover {
+    background: #B8174C;
+    border-radius: 8px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #FDD9FF;
+    padding: 20px;
+}
+
+.seccion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    background: #FBCFFF;
+    border: 1px solid #FA8FE4;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 15px auto;
+}
+
+.subtitulo {
+    color: #EF3E79;
+    text-align: center;
+    margin: 10px 0 20px;
+}
+
+.articulo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 15px;
+}
+
+.articulo p {
+    width: 100%;
+    text-align: justify;
+    line-height: 1.8;
+    margin: 10px 0;
+}
+
+.articulo ul {
+    width: 100%;
+    padding-left: 25px;
+    margin: 10px 0;
+    line-height: 1.8;
+}
+
+.articulo li {
+    margin-bottom: 10px;
+}
+
+.articulo img {
+    width: 40%;
+    height: auto;
+    border-radius: 20px;
+    margin: 15px auto;
+}
+
+audio {
+    width: 100%;
+    max-width: 450px;
+    margin: 15px auto;
+}
+
+.seccion:hover {
+    background: #FBC2FF;
+    box-shadow: 0 8px 18px rgba(224, 32, 96, 0.12);
+    border: 2px solid #ED2165;
+}
+
+.subir {
+    color: #ED2165;
+    font-size: 20px;
+    margin: 10px;
+    padding: 10px;
+    text-decoration: none;
+}
+
+footer {
+    background: #242424;
+    color: #FFFFFF;
+    padding: 24px;
+    text-align: center;
+}
+
+footer h3 {
+    margin-bottom: 12px;
+    color: #FFFFFF;
+}
+
+footer h2 {
+    margin-bottom: 12px;
+}
+
+footer p {
+    line-height: 1.7;
+    margin-top: 10px;
+}
+
+footer a {
+    color: #FFFFFF;
+    margin: 0 8px;
+    text-decoration: underline;
+}
+
+.linkred {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.linkred:hover span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+    border-radius: 10px;
+    margin: 10px auto;
+    display: block;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .logo {
+        width: 80px;
+    }
+
+    .titulo {
+        font-size: 44px;
+        text-align: center;
+    }
+
+    .buscar {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .items {
+        flex-wrap: wrap;
+        gap: 5px;
+        padding: 8px;
+    }
+
+    .items a {
+        padding: 10px 5px;
+        font-size: 14px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    .seccion {
+        width: 100%;
+        padding: 15px;
+        margin: 10px auto;
+    }
+
+    .seccion h2 {
+        font-size: 22px;
+    }
+
+    .seccion h3 {
+        font-size: 19px;
+    }
+
+    .seccion {
+        padding: 5px;
+    }
+
+    .seccion p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .seccion ul {
+        font-size: 14px;
+        padding-left: 20px;
+    }
+
+    .seccion img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    audio {
+        width: 100%;
+    }
+
+    .iframe {
+        height: 320px;
+    }
+}

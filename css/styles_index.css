@@ -1,0 +1,291 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+   font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.contenedor {
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #E02060;
+}
+
+.logo {
+  width: 100px;
+  background: #E02060;
+}
+
+.titulo {
+  font-size: 60px;
+  font-family: Great Vibes;
+  color: #FFFFFF;
+  background:#E02060 ;
+}
+
+div a {
+  text-decoration: none;
+}
+
+.buscar {
+  width: 220px;
+  height: 38px;
+  padding: 10px;
+  border: 2px solid #FFFFFF;
+  border-radius: 20px;
+}
+
+.buscar:focus {
+  background: #FCE6FF;;
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background:  #ED2165;
+}
+
+.items {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.items a {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 8px;
+  color: #FFFFFF;
+  text-decoration: none;
+  text-align: center;
+
+}
+
+.items a:hover {
+  background: #B8174C;
+  border-radius: 8px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  background-color: #FDD9FF;
+  align-items: center;
+}
+
+.caja_banner {
+  background: #FDD9FF;;
+  margin: 0;
+  padding: 0;
+
+}
+
+.banner {
+  width: 100%;
+  height: 100%;
+}
+
+.seccion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.subtitulo {
+  color: #ED2165;
+  text-align: center;
+  padding: 10px;
+}
+
+.contenedor_articulos {
+  display: flex;
+  justify-content: space-around;
+}
+
+.articulo {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-content: center;
+  justify-content: space-around;
+  background: #FBCFFF;
+ border: 1px solid #FA8FE4;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 10px;
+}
+
+.articulo:hover {
+  background: #FBC2FF;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(224, 32, 96, 0.12);
+  border: 2px solid #ED2165;
+}
+
+.articuloimagen {
+  width: 90%;
+  border-radius: 20px;
+}
+
+.article h3 {
+  color: #EF3E79;
+  margin: 10px 0;
+}
+
+button {
+  width: 120px;
+  height: 40px;
+  margin: 10px;
+  background: #EF3E79; 
+  border: 0;
+  border-radius: 20px;
+  color: #FFFFFF;
+}
+
+button:hover {
+  background-color: #ED2165;
+  transform: scale(1.03);
+}
+
+.video {
+  width: 80%;
+  border-radius: 10px;
+}
+
+.subir {
+  color: #ED2165;
+  font-size: 20px;
+  margin: 10px;
+  padding: 10px;
+  text-decoration: none;
+}
+
+footer {
+  background: #242424;
+  color: #FFFFFF;
+  padding: 24px;
+  text-align: center;
+}
+
+footer h3 {
+  margin-bottom: 12px;
+  color: #FFFFFF;
+}
+
+footer h2 {
+  margin-bottom: 12px;
+}
+
+footer p {
+  line-height: 1.7;
+  margin-top: 10px;
+}
+
+footer a {
+  color: #FFFFFF;
+  margin: 0 8px;
+  text-decoration: underline;
+}
+
+.linkred {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.linkred:hover span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.iframe {
+  width: 100%;
+  height: 450px;
+  border: 0;
+  border-radius: 10px;
+  margin: 10px auto;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  
+header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .logo {
+        width: 80px;
+    }
+
+    .titulo {
+        font-size: 44px;
+        text-align: center;
+    }
+
+    .buscar {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .items {
+        flex-wrap: wrap;
+        gap: 5px;
+        padding: 8px;
+    }
+
+    .items a {
+        padding: 10px 5px;
+        font-size: 14px;
+    }
+
+  .contenedor_articulos{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .articulo {
+    width: 90%;
+    margin: 30px;
+  }
+
+  .articuloimagen {
+    width: 100%;
+  }
+
+  .video {
+    width: 95%;
+  }
+
+  .boton{
+    width: 220px;
+    height: 50px;
+  }
+
+  .iframe {
+    height: 320px;
+  }
+}
